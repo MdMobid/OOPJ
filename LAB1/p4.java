@@ -7,10 +7,10 @@ public class p4 {
 
         int no;
         int r, sum = 0, temp;
-        Scanner scannerObject = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter a Number: ");
-        no = scannerObject.nextInt();
+        no = sc.nextInt();
         temp = no;
 
         while(no > 0){

@@ -8,14 +8,14 @@ public class p3 {
     private int arr[];
 
     public void input() {
-        Scanner scannerObj = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         System.out.print("Enter number of elements: ");
-        n = scannerObj.nextInt();
+        n = sc.nextInt();
         arr = new int[n];
 
         for (int i = 0; i < n; i++) {
             System.out.print("Enter No. " + (i + 1) + ": ");
-            arr[i] = scannerObj.nextInt();
+            arr[i] = sc.nextInt();
         }
     }
 

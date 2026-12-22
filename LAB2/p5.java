@@ -4,14 +4,14 @@ import java.util.Scanner;
 
 public class p5 {
     public static void main(String[] args) {
-        Scanner scannerObj = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         System.out.print("Enter number of elements: ");
-        int n = scannerObj.nextInt();
+        int n = sc.nextInt();
         int[] arr = new int[n];
 
         System.out.println("Enter " + n + " numbers:");
         for (int i = 0; i < n; i++) {
-            arr[i] = scannerObj.nextInt();
+            arr[i] = sc.nextInt();
         }
 
         boolean[] visited = new boolean[n];

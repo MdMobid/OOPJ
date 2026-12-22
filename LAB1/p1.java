@@ -9,13 +9,13 @@ public class p1 {
         String section;
         String branch;
 
-        Scanner scannerObject = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter Name, Roll No, Section, Branch: ");
-        name = scannerObject.next();
-        roll = scannerObject.nextInt();
-        section = scannerObject.next();
-        branch = scannerObject.next();
+        name = sc.next();
+        roll = sc.nextInt();
+        section = sc.next();
+        branch = sc.next();
 
         System.out.println("Name: " + name);
         System.out.println("Roll No: " + roll);

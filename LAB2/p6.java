@@ -8,12 +8,12 @@ public class p6{
 
     public void input(){
         arr = new int[size][size];
-        Scanner scannerObj = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         for (int i = 0; i < size; i++){
             for (int j = 0; j < size; j++){
                 System.out.print("Enter [" + i + "][" + j+"]: ");
-                arr[i][j] = scannerObj.nextInt();
+                arr[i][j] = sc.nextInt();
             }
         }
     }

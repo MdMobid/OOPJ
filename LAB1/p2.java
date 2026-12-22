@@ -6,10 +6,10 @@ public class p2 {
     public static void main(String[] args){
         int marks;
 
-        Scanner scannerObject = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter Student Marks: ");
-        marks = scannerObject.nextInt();
+        marks = sc.nextInt();
 
         if (marks >= 90){
             System.out.println("O");

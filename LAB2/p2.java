@@ -8,11 +8,11 @@ public class p2 {
 
     public void input(){
         arr = new int[n];
-        Scanner scannerObj = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         for (int i = 0; i < n; i++){
             System.out.print("Enter No." + (i+1) + ": ");
-            arr[i] = scannerObj.nextInt();
+            arr[i] = sc.nextInt();
         }
     }
 

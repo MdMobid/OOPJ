@@ -7,10 +7,10 @@ public class p3 {
 
         int weekNo;
 
-        Scanner scannerObject = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter Week Number: ");
-        weekNo = scannerObject.nextInt();
+        weekNo = sc.nextInt();
 
         switch (weekNo) {
             case 1:
